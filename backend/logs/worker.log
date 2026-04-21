@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/ultimate_ai_company/backend/workers/worker.py", line 1, in <module>
+    from rq import Worker, Queue, Connection
+ImportError: cannot import name 'Connection' from 'rq' (/data/data/com.termux/files/usr/lib/python3.13/site-packages/rq/__init__.py). Did you mean: 'connections'?
